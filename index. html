@@ -1,0 +1,129 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Birthday Shreyuu ❤</title>
+
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      background: linear-gradient(to bottom right, #ff758c, #ff7eb3);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: 'Segoe UI', cursive;
+      overflow: hidden;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.95);
+      padding: 35px;
+      border-radius: 25px;
+      text-align: center;
+      width: 340px;
+      box-shadow: 0 0 30px rgba(255, 0, 100, 0.5);
+      animation: fadeIn 2s ease;
+    }
+
+    h1 {
+      color: #ff2f6d;
+      animation: heartbeat 1.5s infinite;
+    }
+
+    p {
+      color: #444;
+      font-size: 16px;
+      line-height: 1.7;
+    }
+
+    .signature {
+      margin-top: 18px;
+      font-style: italic;
+      color: #ff2f6d;
+      font-size: 19px;
+    }
+
+    button {
+      margin-top: 20px;
+      padding: 14px 22px;
+      border: none;
+      border-radius: 30px;
+      background: #ff2f6d;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+      box-shadow: 0 0 10px rgba(255, 47, 109, 0.6);
+    }
+
+    button:hover {
+      background: #e6005c;
+    }
+
+    @keyframes heartbeat {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.08); }
+      100% { transform: scale(1); }
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: scale(0.85); }
+      to { opacity: 1; transform: scale(1); }
+    }
+
+    .heart {
+      position: absolute;
+      color: red;
+      font-size: 20px;
+      animation: float 7s infinite;
+    }
+
+    @keyframes float {
+      0% { bottom: -10px; opacity: 0; }
+      50% { opacity: 1; }
+      100% { bottom: 120%; opacity: 0; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="card">
+    <h1>Happy Birthday Shreyuu ❤</h1>
+    <p>
+      To my favorite person in this whole world 💕<br><br>
+      Shreyuu, you are the reason my heart beats a little faster,
+      my smile lasts a little longer,
+      and my days feel a lot more beautiful 🌹<br><br>
+      Every moment with you feels like a love story
+      I never want to end ✨
+    </p>
+
+    <div class="signature">
+      Forever yours ❤
+    </div>
+
+    <button onclick="surprise()">Click for Love 💌</button>
+  </div>
+
+  <script>
+    function surprise() {
+      alert("💖 Happy Birthday Shreyuu 💖\nYou are my heart, my happiness & my forever 🥰");
+    }
+
+    // Floating hearts
+    for (let i = 0; i < 25; i++) {
+      let heart = document.createElement("div");
+      heart.innerHTML = "❤";
+      heart.className = "heart";
+      heart.style.left = Math.random() * 100 + "vw";
+      heart.style.animationDelay = Math.random() * 6 + "s";
+      heart.style.fontSize = (16 + Math.random() * 24) + "px";
+      document.body.appendChild(heart);
+    }
+  </script>
+
+</body>
+
+</html>
